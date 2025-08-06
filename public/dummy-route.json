@@ -1,0 +1,15 @@
+
+
+
+[
+  { "latitude": 28.6139, "longitude": 77.2090, "timestamp": "2024-08-06T10:00:00Z" },
+  { "latitude": 28.7041, "longitude": 77.1025, "timestamp": "2024-08-06T10:00:05Z" },
+  { "latitude": 26.9124, "longitude": 75.7873, "timestamp": "2024-08-06T10:00:10Z" },
+  { "latitude": 24.5854, "longitude": 73.7125, "timestamp": "2024-08-06T10:00:15Z" },
+  { "latitude": 23.0225, "longitude": 72.5714, "timestamp": "2024-08-06T10:00:20Z" },
+  { "latitude": 19.0760, "longitude": 72.8777, "timestamp": "2024-08-06T10:00:25Z" },
+  { "latitude": 18.5204, "longitude": 73.8567, "timestamp": "2024-08-06T10:00:30Z" },
+  { "latitude": 17.3850, "longitude": 78.4867, "timestamp": "2024-08-06T10:00:35Z" },
+  { "latitude": 13.0827, "longitude": 80.2707, "timestamp": "2024-08-06T10:00:40Z" },
+  { "latitude": 12.9716, "longitude": 77.5946, "timestamp": "2024-08-06T10:00:45Z" }
+]
